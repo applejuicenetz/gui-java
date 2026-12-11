@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "ajgui",
+      "request": "launch",
+      "mainClass": "de.applejuicenet.client.AppleJuiceClient",
+      "projectName": "AJCoreGUI",
+      "cwd": "${workspaceFolder}/resources",
+      "vmArgs": "-Dapple.awt.application.appearance=system -DDebug"
+    }
+  ]
+}

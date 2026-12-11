@@ -10,3 +10,11 @@ pom.xml.versionsBackup
 
 # lokale Arbeitsnotizen
 PLAN.md
+
+# VS Code: nur gemeinsame Konfiguration versionieren
+.vscode/*
+!.vscode/launch.json
+!.vscode/settings.json
+.classpath
+.project
+.settings/
